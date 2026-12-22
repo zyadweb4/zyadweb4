@@ -1,43 +1,51 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/zyadweb4/zyadweb4/main/assets/hero.svg" width="100%" alt="Zyad Mohamed — GIS · WordPress · Web Developer · Data Entry · QA Testing" />
+  <a href="https://zyad-mohamed-abdelfattah.vercel.app"><img src="https://raw.githubusercontent.com/zyadweb4/zyadweb4/main/assets/hero.svg" width="100%" alt="Zyad Abdelfattah: GIS Developer · QA Engineer · Web Developer · Product Manager" /></a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2400&pause=700&color=29B6F6&center=true&vCenter=true&width=820&height=60&lines=Surveying+%26+GIS+graduate+%E2%80%94+Damanhur+University+2026;ArcGIS+Pro+%C2%B7+QGIS+%C2%B7+AutoCAD+%C2%B7+Civil+3D;WordPress+%C2%B7+Web+Developer+%C2%B7+Data+Entry;QA+Tester+for+web+%26+mobile+apps+at+Findo+Group;From+field+survey+to+final+delivery." alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=800&color=FF7A2E&center=true&vCenter=true&width=860&height=50&lines=GIS+Developer+%C2%B7+ArcGIS+Pro+%C2%B7+ArcPy+%C2%B7+QGIS;QA+Engineer+%C2%B7+web+%26+mobile+%C2%B7+174+defects+documented;Product+Manager+(Diplomas)+%40+GeoFusion;Building+GeoPilot%2C+an+ArcGIS+Pro+add-in;From+field+survey+to+final+delivery." alt="GIS Developer · QA Engineer · Product Manager" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/OPEN_TO-REMOTE_WORK-00A9E0?style=for-the-badge&labelColor=0d1b2a" alt="Open to remote work" />
-  <img src="https://img.shields.io/badge/BASED_IN-EGYPT-4FC3F7?style=for-the-badge&labelColor=0d1b2a" alt="Based in Egypt" />
+  <a href="https://zyad-mohamed-abdelfattah.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-3D_SITE-FF7A2E?style=for-the-badge&labelColor=16130F" alt="Portfolio" /></a>
+  <img src="https://img.shields.io/badge/OPEN_TO-REMOTE_WORK-FF7A2E?style=for-the-badge&labelColor=16130F" alt="Open to remote work" />
+  <img src="https://img.shields.io/badge/BASED_IN-KAFR_EL--DAWWAR%2C_EGYPT-FF7A2E?style=for-the-badge&labelColor=16130F" alt="Kafr El-Dawwar, Egypt" />
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/zyadweb4/zyadweb4/main/assets/command-center.svg" width="100%" alt="GIS command center" />
-</p>
+<p align="center"><img src="https://raw.githubusercontent.com/zyadweb4/zyadweb4/main/assets/stats.svg" width="100%" alt="61K+ survey points · 174 defects in 13 QA reports · 128 ArcPy scripts · about 4 years" /></p>
 
-## What I do
+## Who I am
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/zyadweb4/zyadweb4/main/assets/focus.svg" width="100%" alt="GIS & Surveying · WordPress · Web Developer · Data Entry · QA Testing" />
-</p>
+I'm a **GIS developer** with about four years of hands-on work in ArcGIS Pro, QGIS, AutoCAD and Civil 3D. I turn multi-step geoprocessing into repeatable, automated workflows with **Python and ArcPy**, and I'm building **GeoPilot**, my own ArcGIS Pro add-in.
 
-<p align="center"><img src="https://raw.githubusercontent.com/zyadweb4/zyadweb4/main/assets/divider.svg" width="100%" alt="" /></p>
+I'm also a **QA engineer** for web and mobile apps at **Findo Group**, and since November 2026 the **Product Manager for Diplomas at GeoFusion**.
 
-## About me
-
-I'm a **Surveying & GIS graduate** (B.A. Geography — Surveying & GIS, Damanhur University, 2026, grade *Very Good*, ranked 3rd) with about **4 years of hands-on work in AutoCAD, Civil 3D and GIS**, and I currently work as a **QA Tester** for web and mobile apps at **Findo Group**.
-
-My graduation project was an **AI-integrated smart city in Hurghada**, taken from field survey to final outputs in ArcGIS Pro, Civil 3D, AutoCAD, InfraWorks and SketchUp. It won a certificate of appreciation for excellence.
+B.A. Geography, Surveying & GIS · Damanhur University, 2026 · grade *Very Good* · **ranked 3rd** in the faculty.
 
 ```text
 $ whoami
 name        Zyad Mohamed Abdelfattah
-focus       GIS & surveying · CAD drafting (AutoCAD, Civil 3D) · QA testing · data
-now         QA Tester @ Findo Group (remote)
-education   B.A. Geography, Surveying & GIS — Damanhur University, 2026 (Very Good, 3rd)
+roles       GIS Developer · QA Engineer · Web Developer · Product Manager
+now         Product Manager (Diplomas) @ GeoFusion · QA + Flutter @ Findo Group
+building    GeoPilot v1.2.11, ArcGIS Pro add-in (C# / .NET + Python engine)
 languages   Arabic (native) · English (working)
 motto       "From field survey to final delivery."
 ```
+
+<p align="center"><img src="https://raw.githubusercontent.com/zyadweb4/zyadweb4/main/assets/divider.svg" width="100%" alt="" /></p>
+
+## One link per job
+
+Every track has its own page and its own pinned link that opens the portfolio with that track first: its projects, its CV, its role.
+
+<p align="center"><img src="https://raw.githubusercontent.com/zyadweb4/zyadweb4/main/assets/tracks.svg" width="100%" alt="GIS & surveying · QA testing · Web development · Data entry & SEO" /></p>
+
+| Track | Page | Pinned portfolio link | CV |
+|:---|:---|:---|:---|
+| **GIS & Surveying** | [gis.html](https://zyad-mohamed-abdelfattah.vercel.app/gis.html) | [`?focus=gis`](https://zyad-mohamed-abdelfattah.vercel.app/?focus=gis) | [PDF](https://zyad-mohamed-abdelfattah.vercel.app/cv/Zyad_Mohamed_Abdelfattah_GIS_CV.pdf) |
+| **QA Testing** | [qa.html](https://zyad-mohamed-abdelfattah.vercel.app/qa.html) | [`?focus=qa`](https://zyad-mohamed-abdelfattah.vercel.app/?focus=qa) | [PDF](https://zyad-mohamed-abdelfattah.vercel.app/cv/Zyad_Mohamed_Abdelfattah_QA_Engineer_CV.pdf) |
+| **Web Development** | [web.html](https://zyad-mohamed-abdelfattah.vercel.app/web.html) | [`?focus=web`](https://zyad-mohamed-abdelfattah.vercel.app/?focus=web) | |
+| **Data Entry & SEO** | [data.html](https://zyad-mohamed-abdelfattah.vercel.app/data.html) | [`?focus=data`](https://zyad-mohamed-abdelfattah.vercel.app/?focus=data) | [PDF](https://zyad-mohamed-abdelfattah.vercel.app/cv/Zyad_Mohamed_Abdelfattah_Data_Entry_CV.pdf) |
 
 <p align="center"><img src="https://raw.githubusercontent.com/zyadweb4/zyadweb4/main/assets/divider.svg" width="100%" alt="" /></p>
 
@@ -45,92 +53,86 @@ motto       "From field survey to final delivery."
 
 | When | Role | What I do |
 |:---|:---|:---|
-| Oct 2025 – now | **QA Tester** · Findo Group (remote) | Manual testing of web and mobile apps (Flutter, iOS/Android) before every release · clear bug reports in Jira (steps, expected vs actual, screenshots) and re-testing fixes · testing AI features and reviewing Arabic text and right-to-left layouts |
-| 2023 – 2025 | **Data Entry & SEO Specialist** · Findo Group (remote) | Large Arabic/English data entry with checks against source documents · reports in Excel, Word and PowerPoint, SQL look-ups · ran a women's shoe e-commerce store for a year: product data, prices, sizes and SEO blog articles, search optimization and social growth |
-| 2023 – 2026 | **Surveying & GIS** · Damanhur University | Field training on Total Station, GPS, Level and Echo Sounder · processing in Sokkia Link and Surfer · analysis in ArcGIS Pro and QGIS · design in AutoCAD and Civil 3D |
+| Nov 2026 – now | **Product Manager, Diplomas** · GeoFusion | Two high-diploma programmes aligned with Saudi national academic standards · Saudi market research for positioning · recruiting and vetting Saudi academics · the product vision for the diplomas unit |
+| Jun 2025 – now | **QA Engineer + Flutter** · Findo Group (remote) | Testing Flutter apps on iOS and Android and web platforms before every release · 174 defects documented in 13 reports · bug reports in Jira with steps, expected vs actual and screenshots · built **QA Pro**, 20 automated test suites with Electron + Playwright |
+| Feb 2024 – Feb 2025 | **WordPress Developer** · Findo Group | Riza Queen store, ARK corporate site, UrClinic system, Mazayada platform · domain, hosting, SSL, security and SEO |
+| 2023 – now | **Data Entry & SEO** · Findo Group | Arabic and English records checked against their sources · reports in Excel, Word and PowerPoint · SQL look-ups · SEO articles |
+| 2023 – 2026 | **Surveying & GIS** · Damanhur University | Field work on total station, GPS, level and echo sounder · graduation project: an AI-integrated smart city in Hurghada, awarded for excellence |
 
 <p align="center"><img src="https://raw.githubusercontent.com/zyadweb4/zyadweb4/main/assets/divider.svg" width="100%" alt="" /></p>
 
-## Certificates
+## GeoPilot
 
-- 🏆 **Certificate of appreciation for excellence — graduation project** · Geography Dept., Faculty of Arts, Damanhur University (2025/2026)
-- 📐 **Surveying software: Sokkia Link, Surfer, AutoCAD and Civil 3D** — grade Very Good · Misr Public Library, Damanhour (Nov 2024 – Jun 2025)
-- 🛰️ **Statement of proficiency in surveying instruments and software** · Faculty of Arts, Damanhur University (2023 – 2025)
-- 🤖 **Claude 101** · Anthropic (Jul 2026)
+My ArcGIS Pro add-in (C# / .NET with a Python engine): pick an analysis, enter the minimum, and it runs every geoprocessing step, writes real ArcPy code and returns symbolised layers ready for the map layout.
 
-<p align="center"><img src="https://raw.githubusercontent.com/zyadweb4/zyadweb4/main/assets/divider.svg" width="100%" alt="" /></p>
-
-## Tech stack
-
-**GIS, surveying & technical office**
-
-<p>
-  <img src="https://img.shields.io/badge/ArcGIS_Pro-2C7FB8?style=for-the-badge&logo=arcgis&logoColor=white" alt="ArcGIS Pro" />
-  <img src="https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white" alt="QGIS" />
-  <img src="https://img.shields.io/badge/AutoCAD-E51050?style=for-the-badge&logo=autodesk&logoColor=white" alt="AutoCAD" />
-  <img src="https://img.shields.io/badge/Civil_3D-0696D7?style=for-the-badge&logo=autodesk&logoColor=white" alt="Civil 3D" />
-  <img src="https://img.shields.io/badge/InfraWorks-0696D7?style=for-the-badge&logo=autodesk&logoColor=white" alt="InfraWorks" />
-  <img src="https://img.shields.io/badge/Revit-186BFF?style=for-the-badge&logo=autodesk&logoColor=white" alt="Revit" />
-  <img src="https://img.shields.io/badge/SketchUp-005F9E?style=for-the-badge&logo=sketchup&logoColor=white" alt="SketchUp" />
-  <img src="https://img.shields.io/badge/Sokkia_Link-1b263b?style=for-the-badge" alt="Sokkia Link" />
-  <img src="https://img.shields.io/badge/Surfer-1b263b?style=for-the-badge" alt="Surfer" />
-</p>
-
-**QA & data**
-
-<p>
-  <img src="https://img.shields.io/badge/Manual_Testing-29B6F6?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Manual testing" />
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
-  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
-</p>
-
-**Web & apps**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,wordpress,laravel,bootstrap,flutter,androidstudio,react,figma,git,github,vscode" alt="Web and app tools" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/zyadweb4/zyadweb4/main/assets/tech-marquee.svg" width="100%" alt="Tools marquee" />
-</p>
+- **128** ready ArcPy scripts in 13 sections · **6** one-click project templates · **398+** automated engine tests
+- Hydrology & flood risk, surveying import, smart land subdivision, water-network design, Arcade rules, an AI copilot
 
 <p align="center"><img src="https://raw.githubusercontent.com/zyadweb4/zyadweb4/main/assets/divider.svg" width="100%" alt="" /></p>
 
 ## Featured repositories
 
 <p align="center">
-  <a href="https://github.com/zyadweb4/gis-survey-toolkit"><img src="https://github-readme-stats.vercel.app/api/pin/?username=zyadweb4&repo=gis-survey-toolkit&hide_border=true&title_color=29B6F6&icon_color=00A9E0&text_color=c9d1d9&bg_color=0d1b2a" alt="gis-survey-toolkit" /></a>
-  <a href="https://github.com/zyadweb4/qa-automation-playwright"><img src="https://github-readme-stats.vercel.app/api/pin/?username=zyadweb4&repo=qa-automation-playwright&hide_border=true&title_color=29B6F6&icon_color=00A9E0&text_color=c9d1d9&bg_color=0d1b2a" alt="qa-automation-playwright" /></a>
-  <a href="https://github.com/zyadweb4/n8n-job-hunter"><img src="https://github-readme-stats.vercel.app/api/pin/?username=zyadweb4&repo=n8n-job-hunter&hide_border=true&title_color=29B6F6&icon_color=00A9E0&text_color=c9d1d9&bg_color=0d1b2a" alt="n8n-job-hunter" /></a>
-  <a href="https://github.com/zyadweb4/Daily-plan"><img src="https://github-readme-stats.vercel.app/api/pin/?username=zyadweb4&repo=Daily-plan&hide_border=true&title_color=29B6F6&icon_color=00A9E0&text_color=c9d1d9&bg_color=0d1b2a" alt="Daily-plan" /></a>
-  <a href="https://github.com/zyadweb4/portfolio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=zyadweb4&repo=portfolio&hide_border=true&title_color=29B6F6&icon_color=00A9E0&text_color=c9d1d9&bg_color=0d1b2a" alt="portfolio" /></a>
+  <a href="https://github.com/zyadweb4/portfolio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=zyadweb4&repo=portfolio&hide_border=false&border_color=ECE6DE&title_color=FF7A2E&icon_color=FF7A2E&text_color=3B352E&bg_color=FFFFFF" alt="portfolio" /></a>
+  <a href="https://github.com/zyadweb4/gis-survey-toolkit"><img src="https://github-readme-stats.vercel.app/api/pin/?username=zyadweb4&repo=gis-survey-toolkit&hide_border=false&border_color=ECE6DE&title_color=FF7A2E&icon_color=FF7A2E&text_color=3B352E&bg_color=FFFFFF" alt="gis-survey-toolkit" /></a>
+  <a href="https://github.com/zyadweb4/qa-automation-playwright"><img src="https://github-readme-stats.vercel.app/api/pin/?username=zyadweb4&repo=qa-automation-playwright&hide_border=false&border_color=ECE6DE&title_color=FF7A2E&icon_color=FF7A2E&text_color=3B352E&bg_color=FFFFFF" alt="qa-automation-playwright" /></a>
+  <a href="https://github.com/zyadweb4/n8n-job-hunter"><img src="https://github-readme-stats.vercel.app/api/pin/?username=zyadweb4&repo=n8n-job-hunter&hide_border=false&border_color=ECE6DE&title_color=FF7A2E&icon_color=FF7A2E&text_color=3B352E&bg_color=FFFFFF" alt="n8n-job-hunter" /></a>
 </p>
 
 | Repository | What it is |
 |:---|:---|
-| [**gis-survey-toolkit**](https://github.com/zyadweb4/gis-survey-toolkit) | Python: total station / GPS points (UTM) → GeoJSON & KML, UTM ↔ WGS 84, parcel area in m² and feddan. Tested with pytest + GitHub Actions. |
-| [**qa-automation-playwright**](https://github.com/zyadweb4/qa-automation-playwright) | Playwright + TypeScript end-to-end tests with page objects and CI, plus a test plan, test cases and bug reports. |
-| [**n8n-job-hunter**](https://github.com/zyadweb4/n8n-job-hunter) | n8n workflow that collects remote jobs, scores them with AI against my profile, writes cover letters and emails me a daily summary. |
+| [**portfolio**](https://github.com/zyadweb4/portfolio) | This 3D portfolio: Three.js topographic map of Egypt, scroll-driven project cards, separate GIS / QA / Web / Data pages, pinned links per job. |
+| [**gis-survey-toolkit**](https://github.com/zyadweb4/gis-survey-toolkit) | Python: total station / GPS points (UTM) to GeoJSON and KML, UTM ↔ WGS 84, parcel area in m² and feddan. Tested with pytest + GitHub Actions. |
+| [**qa-automation-playwright**](https://github.com/zyadweb4/qa-automation-playwright) | 15 end-to-end tests in Playwright + TypeScript with page objects and CI, mapped one-to-one to a test plan, test cases and bug reports. |
+| [**n8n-job-hunter**](https://github.com/zyadweb4/n8n-job-hunter) | A 34-node n8n workflow: collects remote jobs from six sources, scores each one and writes a cover letter with AI, emails a daily summary. |
 
 <p align="center"><img src="https://raw.githubusercontent.com/zyadweb4/zyadweb4/main/assets/divider.svg" width="100%" alt="" /></p>
 
-## Selected work
+## Certificates
 
-| Project | Description | Stack |
-|:---:|:---|:---|
-| **RNTUP** | Rental marketplace for properties & cars — Flutter app with location-based search & filtering, listing-context chat, tenant management, maps and push notifications, plus an admin dashboard. | Flutter, Backend |
-| **Clinic System** | Clinic & medical-center management dashboard — appointments, doctors, patients, services, revenue, live reports, subscriptions & payment. | Full-Stack |
-| **Footwear Store** | Women's footwear e-commerce — brand identity and front-end, products with sizes & colors, cart, checkout and shipping, admin dashboard. Bilingual. | Design + Dev |
-| **Findo Group** | Corporate site for a software company — services (apps, sites, ERP, POS) with full Arabic/English support. | Web, WordPress |
-| **Smart city, Hurghada** | Graduation project: field survey → GIS analysis → infrastructure and road design in Civil 3D / InfraWorks → 3D views in SketchUp. | ArcGIS Pro, Civil 3D, InfraWorks |
+- 🆕 **Spatial Data Science: The New Frontier in Analytics** · Esri MOOC, 6 weeks · Nov 2026
+- **Getting Started with Spatial Analysis** · Esri · Nov 2026
+- **Introduction to ArcGIS (60 hours)** · ITI · 2026
+- **Working with Charts and Reports in ArcGIS Pro** · **ArcGIS Pro Basics** · Esri · Feb 2025
+- 🏆 **Certificate of appreciation for excellence, graduation project** · Geography Dept., Damanhur University · 2026
+- **Surveying software: Sokkia Link, Surfer, AutoCAD, Civil 3D** · Misr Public Library, Damanhour · 2025
+- **Statement of proficiency in surveying instruments** · level, total station, GPS, echo sounder
+- **CSS: from basics to pro** · Skillshare · Oct 2026 · **Claude 101** · Anthropic · Jul 2026
 
-<p align="center">
-  <a href="https://zyad-mohamed-abdelfattah.vercel.app"><img src="https://img.shields.io/badge/See_my_portfolio-29B6F6?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1b2a" alt="Portfolio" /></a>
+<p align="center"><img src="https://raw.githubusercontent.com/zyadweb4/zyadweb4/main/assets/divider.svg" width="100%" alt="" /></p>
+
+## Tools
+
+**GIS, surveying & CAD**
+
+<p>
+  <img src="https://img.shields.io/badge/ArcGIS_Pro-FF7A2E?style=for-the-badge&logo=arcgis&logoColor=white" alt="ArcGIS Pro" />
+  <img src="https://img.shields.io/badge/ArcPy-FF7A2E?style=for-the-badge&logo=python&logoColor=white" alt="ArcPy" />
+  <img src="https://img.shields.io/badge/QGIS-FF7A2E?style=for-the-badge&logo=qgis&logoColor=white" alt="QGIS" />
+  <img src="https://img.shields.io/badge/Arcade-FF7A2E?style=for-the-badge" alt="Arcade" />
+  <img src="https://img.shields.io/badge/ModelBuilder-FF7A2E?style=for-the-badge" alt="ModelBuilder" />
+  <img src="https://img.shields.io/badge/AutoCAD-16130F?style=for-the-badge&logo=autodesk&logoColor=white" alt="AutoCAD" />
+  <img src="https://img.shields.io/badge/Civil_3D-16130F?style=for-the-badge&logo=autodesk&logoColor=white" alt="Civil 3D" />
+  <img src="https://img.shields.io/badge/InfraWorks-16130F?style=for-the-badge&logo=autodesk&logoColor=white" alt="InfraWorks" />
+  <img src="https://img.shields.io/badge/SketchUp-16130F?style=for-the-badge&logo=sketchup&logoColor=white" alt="SketchUp" />
+  <img src="https://img.shields.io/badge/Surfer-16130F?style=for-the-badge" alt="Surfer" />
+  <img src="https://img.shields.io/badge/Global_Mapper-16130F?style=for-the-badge" alt="Global Mapper" />
+</p>
+
+**Code, QA & data**
+
+<p>
+  <img src="https://img.shields.io/badge/Python-FF7A2E?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C%23_/_.NET-FF7A2E?style=for-the-badge&logo=dotnet&logoColor=white" alt="C# / .NET" />
+  <img src="https://img.shields.io/badge/TypeScript-FF7A2E?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Playwright-FF7A2E?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
+  <img src="https://img.shields.io/badge/Jira-16130F?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
+  <img src="https://img.shields.io/badge/Flutter-16130F?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/WordPress-16130F?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress" />
+  <img src="https://img.shields.io/badge/SQL-16130F?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/Power_BI-16130F?style=for-the-badge&logo=powerbi&logoColor=white" alt="Power BI" />
+  <img src="https://img.shields.io/badge/n8n-16130F?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+  <img src="https://img.shields.io/badge/Claude_Code-16130F?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code" />
 </p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/zyadweb4/zyadweb4/main/assets/divider.svg" width="100%" alt="" /></p>
@@ -138,15 +140,8 @@ motto       "From field survey to final delivery."
 ## GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=zyadweb4&show_icons=true&hide_border=true&title_color=29B6F6&icon_color=00A9E0&text_color=c9d1d9&bg_color=0d1b2a" height="170" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zyadweb4&layout=compact&hide_border=true&title_color=29B6F6&text_color=c9d1d9&bg_color=0d1b2a" height="170" alt="Top languages" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zyadweb4/zyadweb4/output/github-contribution-grid-snake-dark.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/zyadweb4/zyadweb4/output/github-contribution-grid-snake.svg" />
-  </picture>
+  <img src="https://github-readme-stats.vercel.app/api?username=zyadweb4&show_icons=true&hide_border=false&border_color=ECE6DE&title_color=FF7A2E&icon_color=FF7A2E&text_color=3B352E&bg_color=FFFFFF" height="170" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zyadweb4&layout=compact&hide_border=false&border_color=ECE6DE&title_color=FF7A2E&text_color=3B352E&bg_color=FFFFFF" height="170" alt="Top languages" />
 </p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/zyadweb4/zyadweb4/main/assets/divider.svg" width="100%" alt="" /></p>
@@ -154,12 +149,12 @@ motto       "From field survey to final delivery."
 ## Contact
 
 <p align="center">
-  <a href="https://zyad-mohamed-abdelfattah.vercel.app"><img src="https://img.shields.io/badge/Portfolio-zyad--mohamed--abdelfattah-29B6F6?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1b2a" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/zyad-mohamed-abdelfattah-37b9223bb"><img src="https://img.shields.io/badge/LinkedIn-Connect-29B6F6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1b2a" alt="LinkedIn" /></a>
-  <a href="mailto:z7887008@gmail.com"><img src="https://img.shields.io/badge/Email-z7887008%40gmail.com-29B6F6?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1b2a" alt="Email" /></a>
-  <a href="https://wa.me/201025370757"><img src="https://img.shields.io/badge/WhatsApp-Message-29B6F6?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=0d1b2a" alt="WhatsApp" /></a>
+  <a href="https://zyad-mohamed-abdelfattah.vercel.app"><img src="https://img.shields.io/badge/Portfolio-zyad--mohamed--abdelfattah-FF7A2E?style=for-the-badge&logo=vercel&logoColor=white&labelColor=16130F" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/zyad-mohamed-abdelfattah-37b9223bb"><img src="https://img.shields.io/badge/LinkedIn-Connect-FF7A2E?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=16130F" alt="LinkedIn" /></a>
+  <a href="mailto:z7887008@gmail.com"><img src="https://img.shields.io/badge/Email-z7887008%40gmail.com-FF7A2E?style=for-the-badge&logo=gmail&logoColor=white&labelColor=16130F" alt="Email" /></a>
+  <a href="https://wa.me/201025370757"><img src="https://img.shields.io/badge/WhatsApp-Message-FF7A2E?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=16130F" alt="WhatsApp" /></a>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1b2a,40:29B6F6,100:00A9E0&height=140&section=footer&text=Thanks%20for%20visiting!&fontSize=22&fontColor=FFFFFF&fontAlignY=65&animation=fadeIn" width="100%" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFE3CF,50:FF9A5A,100:FF7A2E&height=130&section=footer&text=From%20field%20survey%20to%20final%20delivery.&fontSize=20&fontColor=16130F&fontAlignY=70" width="100%" alt="" />
 </p>

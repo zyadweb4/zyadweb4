@@ -1,20 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" role="img" aria-label="">
-  <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#29B6F6" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#4FC3F7"/>
-      <stop offset="1" stop-color="#29B6F6" stop-opacity="0"/>
-    </linearGradient>
-    <style>
-      .dot{animation:run 4s linear infinite}
-      @keyframes run{from{transform:translateX(0)}to{transform:translateX(1200px)}}
-      @media (prefers-reduced-motion: reduce){.dot{animation:none}}
-    </style>
-  </defs>
-  <rect x="0" y="11" width="1200" height="2" fill="url(#g)" opacity=".5"/>
-  <g class="dot">
-    <rect x="-160" y="11" width="160" height="2" fill="url(#g)"/>
-    <circle cx="0" cy="12" r="4" fill="#FFFFFF"/>
-    <circle cx="0" cy="12" r="8" fill="#29B6F6" opacity=".35"/>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="40" viewBox="0 0 1280 40">
+<style>@keyframes run{from{offset-distance:0%}to{offset-distance:100%}}
+.dot{offset-path:path('M0 20 C 160 6, 320 34, 480 20 S 800 6, 960 20 S 1180 30, 1280 20');animation:run 7s linear infinite}</style>
+<path d="M0 20 C 160 6, 320 34, 480 20 S 800 6, 960 20 S 1180 30, 1280 20" fill="none" stroke="#FF7A2E" stroke-width="1.5" opacity=".5"/>
+<path d="M0 26 C 160 12, 320 40, 480 26 S 800 12, 960 26 S 1180 36, 1280 26" fill="none" stroke="#8A8178" stroke-width=".8" opacity=".25"/>
+<circle class="dot" r="4" fill="#FF7A2E"/></svg>
