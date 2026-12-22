@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://zyad-mohamed-abdelfattah.vercel.app"><img src="https://raw.githubusercontent.com/zyadweb4/zyadweb4/main/assets/hero.svg" width="100%" alt="Zyad Abdelfattah: GIS Developer · QA Engineer · Web Developer · Product Manager" /></a>
+  <a href="https://zyad-mohamed-abdelfattah.vercel.app"><img src="https://raw.githubusercontent.com/zyadweb4/zyadweb4/main/assets/hero.svg" width="100%" alt="Zyad Mohamed: GIS Developer · QA Engineer · Web Developer · Product Manager" /></a>
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@ B.A. Geography, Surveying & GIS · Damanhur University, 2026 · grade *Very Good
 
 ```text
 $ whoami
-name        Zyad Mohamed Abdelfattah
+name        Zyad Mohamed
 roles       GIS Developer · QA Engineer · Web Developer · Product Manager
 now         Product Manager (Diplomas) @ GeoFusion · QA + Flutter @ Findo Group
 building    GeoPilot v1.2.11, ArcGIS Pro add-in (C# / .NET + Python engine)
